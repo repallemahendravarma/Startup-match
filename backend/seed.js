@@ -15,7 +15,7 @@ const seedData = async () => {
         if (!adminExists) {
             await User.create({
                 email: 'admin@startupmatch.com',
-                password: 'adminpassword123',
+                password: 'admin',
                 role: 'ADMIN',
                 isActive: true
             });
